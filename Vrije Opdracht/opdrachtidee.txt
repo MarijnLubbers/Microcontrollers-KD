@@ -1,0 +1,63 @@
+Beschrijving vrije opdracht:
+
+Situatie: 
+
+Je bent als ontwikkelaar gevraagd een interactieve toepassing te ontwerpen met een Arduino of vergelijkbare microcontroller. De toepassing moet reageren op input van de omgeving en een duidelijke reactie geven via meerdere uitvoercomponenten. 
+
+Je kiest zelf de toepassing, stelt zelf de eisen aan de werking en ontwerpt de volledige schakeling en het programma. Je vraagt de docent voor een goedkeuring voordat je begint. 
+
+Zorg ervoor dat je een systeem bouwt dat meer omvat dan een simpele sensor met led. 
+
+ 
+
+Eisen aan het project (minimale complexiteit) 
+
+Invoer 
+
+Minimaal 2 verschillende soorten invoerapparaten, zoals: 
+bewegingssensor 
+afstandssensor 
+lichtsensor 
+drukknoppen of schakelaars 
+temperatuur- of vochtigheidssensor 
+toetsenbord (numpad) 
+potmeter of joystick 
+ 
+Uitvoer 
+
+Minimaal 3 verschillende soorten uitvoerapparaten, zoals: 
+meerdere LEDs (kleurcodering of patronen) 
+buzzer/piezo 
+servo- of DC-motor 
+LCD- of OLED-display 
+relais of andere actuators 
+ 
+Gedrag 
+
+Minimaal 3 unieke situaties die door het programma herkend worden, elk met een andere reactie. (Je programma moet minstens drie verschillende situaties kunnen herkennen op basis van invoer (zoals sensorgegevens, tijd, of gebruikersinput) en daarop steeds op een andere manier reageren met uitvoer (zoals LED’s, geluid of motoren).) 
+Tijdgestuurd gedrag: minimaal 1 onderdeel moet reageren op of gebruik maken van een timer of interval (zoals millis()). 
+Een vorm van interactie: er moet een situatie zijn waarin de gebruiker iets kan beïnvloeden (drukken, kiezen, invoeren). 
+Gebruik van functies of methodes voor herbruikbaarheid van code.
+
+
+
+een safe.
+
+Een safe die dicht zit en alleen open gaat als je de juiste code invoert.
+
+Invoer:
+
+Numpad - voor de code die je moet invoeren
+RGB LED Module - om licht te geven wanneer de kluis open is, en kleur te geven of de code goed of fout is.
+
+Uitvoer:
+
+LCD-Display kan je je getallen die je hebt ingvult terugzien. en of het de goede code is of niet.
+Servo motor voor het openen van de kluis.
+Buzzer geluid die je hoort bij het goed of fout invoeren van de kluis.
+
+Als je de code goed invoert kan de kluis worden opengemaakt.
+als de foute code word ingevoerd komt er een fout geluid.
+als je er te lang over doet moet je het weer opnieuw invullen, te vaak fout ingevuld is bvb 20 seconden wachten.
+
+als je de safe open hebt gekregen heb je de mogelijkheid om de kluis een nieuw wachtwoord te geven.
